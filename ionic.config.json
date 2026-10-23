@@ -1,0 +1,7 @@
+{
+  "name": "estilosSass_RicardoCrespo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
