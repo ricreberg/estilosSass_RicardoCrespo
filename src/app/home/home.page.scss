@@ -1,27 +1,41 @@
-#container {
-  text-align: center;
+$color-titulo: #ff0000;
+$color-boton: #0000ff;
+$color-texto-boton: #ffffff;
+$color-borde: #008000;
+$grosor-borde: 3px;
+$espaciado: 24px;
 
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
-}
+.practica {
+  padding: $espaciado;
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
-}
+  &__titulo {
+    color: $color-titulo;
+    text-transform: uppercase;
+    text-align: center;
+  }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
+  &__acciones {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: $espaciado;
+  }
 
-  color: #8c8c8c;
+  &__boton {
+    background-color: $color-boton;
+    color: $color-texto-boton;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
 
-  margin: 0;
-}
-
-#container a {
-  text-decoration: none;
+  &__imagen {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 0 auto;
+    border: $grosor-borde solid $color-borde;
+  }
 }
